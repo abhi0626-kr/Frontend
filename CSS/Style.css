@@ -92,3 +92,9 @@ dl{
 /* If you had 2 or more than 2 HTML Tag with the same name (h3),
  then you can go by using the selectorID("<h3 id="first_h3">") 
  and selectorClass("<h3 class="h3">") to define the CSS properties and values. */
+
+h3#first_h3{
+    /* Box-sizing is a CSS property that determines how the total width and height of an element is calculated. */
+    box-sizing: border-box;
+    box-sizing: content-box;
+ }
