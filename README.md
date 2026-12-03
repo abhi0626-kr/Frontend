@@ -1,91 +1,68 @@
-# Frontend HTML and CSS Examples
+# My Frontend Learning Journey
 
-This repository is a small collection of standalone HTML and CSS practice examples. It is intended for learning and experimenting with common frontend concepts rather than for running as a framework-based application.
+This repository is where I practise frontend development. I’m learning by writing small examples, changing them, and seeing how the browser responds. These are learning exercises, not a finished website.
 
-## What is included
+## What I’m learning
 
-- HTML document structure and language metadata
-- Links and embedded pages with `<a>` and `<iframe>`
-- Images, lists, tables, and forms
-- Select elements, multiple selections, datalists, and textareas
-- HTML5 audio and video elements
-- CSS selectors, colors, borders, spacing, and typography
-- Text alignment, text decoration, text transformation, and background properties
-- A shared stylesheet used by the main example page
-
-## Project structure
-
-```text
-Frontend/
-├── HTML/
-│   ├── index.html
-│   ├── Anchortagredirecthtml.html
-│   ├── BackgroundpropertiesusingCss.html
-│   ├── FormtagHtml.html
-│   ├── Iframe.html
-│   ├── ImageExamplehtmlsimple.html
-│   ├── Languageinhtml.html
-│   ├── ListTagExample.html
-│   ├── MultiselectionDropdown.html
-│   ├── Tableformat.html
-│   ├── TextAllignpropertieslastincss.html
-│   ├── TextDecorationpropertiesusingcss.html
-│   ├── Textpropertiesexamplecss.html
-│   ├── VideoAudioExampleinHtml.html
-│   └── VideoAudioWithAutoplay.html
-└── CSS/
-    └── Style.css
-```
+- **HTML:** page structure, links, images, lists, tables, forms, and media
+- **CSS:** selectors, colors, borders, spacing, text, backgrounds, box sizing, outlines, overflow, and animations
+- **JavaScript:** beginner notes about variables (`var`, `let`, and `const`)
 
 ## Getting started
 
-No package manager, build tool, or server is required.
+There is no build step or package manager to set up.
 
-1. Clone or download the repository.
-2. Open the project in an editor such as Visual Studio Code.
-3. Open any HTML file in a browser.
+1. Open this folder in Visual Studio Code.
+2. Open an HTML file from the `HTML` folder in a browser.
+3. To see edits update more easily, use a local server extension such as **Live Server** and choose **Open with Live Server**.
+4. Change one thing at a time, save, refresh, and note what changed.
 
-For a better editing workflow, install a local static-server extension such as **Live Server** in Visual Studio Code and open the desired HTML file with **Open with Live Server**. A local server is optional; the examples are static files.
+The starting example is [HTML/index.html](HTML/index.html). It practises a student table, ordered and unordered lists, a description list, and CSS. The shared stylesheet is in `CSS/Style.css`.
 
-The main page is [HTML/index.html](HTML/index.html). It demonstrates a table, ordered and unordered lists, a description list, inline CSS, and an external stylesheet.
+## Practice examples
 
-## Example files
+### HTML
 
-| File | Demonstrates |
-| --- | --- |
-| [index.html](HTML/index.html) | Tables, lists, inline CSS, and external CSS |
-| [Anchortagredirecthtml.html](HTML/Anchortagredirecthtml.html) | Links and the `href` attribute |
-| [BackgroundpropertiesusingCss.html](HTML/BackgroundpropertiesusingCss.html) | Fixed, positioned, non-repeating background images |
-| [FormtagHtml.html](HTML/FormtagHtml.html) | Form controls, validation attributes, radio buttons, checkboxes, and dates |
-| [Iframe.html](HTML/Iframe.html) | Embedded YouTube videos and external pages |
-| [ImageExamplehtmlsimple.html](HTML/ImageExamplehtmlsimple.html) | Local, remote, and inline images |
-| [Languageinhtml.html](HTML/Languageinhtml.html) | `lang`, `details`, `select`, `optgroup`, and `progress` |
-| [ListTagExample.html](HTML/ListTagExample.html) | Ordered, unordered, and description lists |
-| [MultiselectionDropdown.html](HTML/MultiselectionDropdown.html) | Multiple-select controls, `textarea`, and `datalist` |
-| [Tableformat.html](HTML/Tableformat.html) | Table styling with element, class, ID, and inline selectors |
-| [TextAllignpropertieslastincss.html](HTML/TextAllignpropertieslastincss.html) | The `text-align-last` property |
-| [TextDecorationpropertiesusingcss.html](HTML/TextDecorationpropertiesusingcss.html) | Text decoration and text transformation |
-| [Textpropertiesexamplecss.html](HTML/Textpropertiesexamplecss.html) | Justified text alignment |
-| [VideoAudioExampleinHtml.html](HTML/VideoAudioExampleinHtml.html) | HTML5 video and audio controls |
-| [VideoAudioWithAutoplay.html](HTML/VideoAudioWithAutoplay.html) | Audio autoplay and muted playback |
-| [Style.css](CSS/Style.css) | Shared CSS selectors and common styling examples |
+- [index.html](HTML/index.html) — tables and different kinds of lists
+- [Anchortagredirecthtml.html](HTML/Anchortagredirecthtml.html) — links
+- [ImageExamplehtmlsimple.html](HTML/ImageExamplehtmlsimple.html) — images
+- [FormtagHtml.html](HTML/FormtagHtml.html), [MultiselectionDropdown.html](HTML/MultiselectionDropdown.html), and [Languageinhtml.html](HTML/Languageinhtml.html) — forms and input controls
+- [Tableformat.html](HTML/Tableformat.html) — tables
+- [Iframe.html](HTML/Iframe.html) — embedded content
+- [VideoAudioExampleinHtml.html](HTML/VideoAudioExampleinHtml.html) and [VideoAudioWithAutoplay.html](HTML/VideoAudioWithAutoplay.html) — audio and video
 
-## Important notes
+### CSS
 
-- This repository does not currently contain a `package.json`, JavaScript application, automated test suite, or production build.
-- Some examples reference files that are not included, such as `IndianFlag.jpg`, `ImageJif.Gif`, `.mp4`, `.mp3`, and `.ogg` files. Add matching assets beside the relevant HTML file or update the source paths before testing those examples.
-- A few examples contain absolute Windows paths from the original author’s computer. These paths will not work on another machine and should be replaced with relative paths, for example `../CSS/Style.css`.
-- Autoplay may be blocked by browser policy. Muted media is more likely to autoplay.
-- `Iframe.html` loads external websites and videos, so it requires an internet connection and may be affected by third-party embedding restrictions.
+- [BackgroundpropertiesusingCss.html](HTML/BackgroundpropertiesusingCss.html) — background images
+- [BoxDiagramusingCss.html](HTML/BoxDiagramusingCss.html), [PaddingWithBoxSizzing.html](HTML/PaddingWithBoxSizzing.html), and [Overflowusinghtml.html](HTML/Overflowusinghtml.html) — box model and overflow
+- [CSSBorderProperties.html](HTML/CSSBorderProperties.html), [OutlineCssExample.html](HTML/OutlineCssExample.html), and [OutlineCssShrothandExample.html](HTML/OutlineCssShrothandExample.html) — borders and outlines
+- [TextAllignpropertieslastincss.html](HTML/TextAllignpropertieslastincss.html), [TextDecorationpropertiesusingcss.html](HTML/TextDecorationpropertiesusingcss.html), and [Textpropertiesexamplecss.html](HTML/Textpropertiesexamplecss.html) — text styling
+- The `Animation*.html` examples — CSS animations
+- [Style.css](CSS/Style.css) and [BoxDiagram.css](CSS/BoxDiagram.css) — stylesheet practice
 
-## Learning workflow
+### JavaScript
 
-1. Start with `index.html` and inspect the page structure.
-2. Open one focused example at a time in the browser.
-3. Change the markup or CSS and refresh the page to observe the result.
-4. Replace hard-coded or absolute asset paths with files stored in the repository.
-5. Keep each example focused on one HTML or CSS concept while experimenting.
+- [JS/README.md](JS/README.md) — notes on `var`, `let`, and `const`
 
-## License
+## How I practise
 
-No license file is currently included. Add a license before distributing or reusing this project.
+1. Pick one example and identify the HTML or CSS concept it demonstrates.
+2. Read the markup and styles, then make a small change.
+3. Open or refresh the page and observe the result.
+4. Try another value or approach, and write down what I learned.
+5. Keep examples small so it’s clear which change caused the result.
+
+## Things to keep in mind
+
+- Some examples expect images, audio, or video files that are not included in this repository. Add the files beside the relevant HTML page or update its asset path.
+- Some pages may use file paths from the original computer. Those paths won’t work on every machine; use a relative path instead, such as `../CSS/Style.css`.
+- Autoplay can be blocked by browser settings. Muted media is more likely to autoplay.
+- Embedded pages and videos may need an internet connection and can be restricted by the source website.
+- This repository currently has no automated tests or production build.
+
+## Next steps
+
+- Practise semantic HTML and accessible labels.
+- Learn responsive layouts with Flexbox and CSS Grid.
+- Build small pages that combine HTML, CSS, and JavaScript.
+- Keep improving file paths so examples work on different computers.
