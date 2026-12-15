@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input type="number" id="num1" placeholder="Enter 1st number">
+  <input type="number" id="num2" placeholder="Enter 2nd number">
+  <br><br>
+  <button id="add">Add +</button>
+  <button id="sub">Subtract -</button>
+  <button id="mul">Multiply *</button>
+  <button id="div">Divide /</button>
+  <h3>Result: <span id="result">0</span></h3>
+
+  <script>
+    function getValues() {
+      let n1 = Number(document.getElementById("num1").value);
+      let n2 = Number(document.getElementById("num2").value);
+      return [n1, n2];
+    }
+
+    document.getElementById("add").addEventListener("click", () => {
+      let [n1, n2] = getValues();
+      document.getElementById("result").innerText = n1 + n2;
+    });
+
+    document.getElementById("sub").addEventListener("click", () => {
+      let [n1, n2] = getValues();
+      document.getElementById("result").innerText = n1 - n2;
+    });
+
+    document.getElementById("mul").addEventListener("click", () => {
+      let [n1, n2] = getValues();
+      document.getElementById("result").innerText = n1 * n2;
+    });
+
+    document.getElementById("div").addEventListener("click", () => {
+      let [n1, n2] = getValues();
+      document.getElementById("result").innerText = n2 !== 0 ? n1 / n2 : "Cannot divide by 0";
+    });
+  </script>
+</body>
+</html>

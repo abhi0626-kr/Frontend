@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button id="btn">Click Me</button>
+  <input id="input" placeholder="Type here">
+  <p id="output"></p>
+
+  <script>
+    let btn = document.getElementById("btn");
+    let input = document.getElementById("input");
+    let out = document.getElementById("output");
+
+    // Mouse Events
+    btn.addEventListener("click", () => out.innerText = "Clicked!");
+    btn.addEventListener("dblclick", () => out.innerText = "Double Clicked!");
+    btn.addEventListener("mouseover", () => out.innerText = "Mouse Over!");
+    btn.addEventListener("mouseout", () => out.innerText = "Mouse Out!");
+
+    // Keyboard Events
+    input.addEventListener("keydown", () => out.innerText = "Key Down!");
+    input.addEventListener("keyup", () => out.innerText = "Key Up!");
+    input.addEventListener("keypress", () => out.innerText = "Key Pressed!");
+
+    // Form Events
+    input.addEventListener("focus", () => out.innerText = "Input Focused!");
+    input.addEventListener("blur", () => out.innerText = "Input Blurred!");
+    input.addEventListener("change", () => out.innerText = "Input Changed!");
+
+    // Window Event
+    window.addEventListener("load", () => console.log("Page Loaded!"));
+  </script>
+</body>
+</html>

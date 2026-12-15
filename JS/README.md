@@ -40,7 +40,18 @@ What is a variable?
                 }
 
 
-What is Hosting?
+2. These are the out console types and output types:-
+    document.write()
+    document.getElementById()
+    window.print()
+    console.log()
+    console.warm()
+    console.table()
+
+3. Use strict key word?
+    "Use Strict" key word is used to avoid some variable asigning hosting rules.
+
+    What is Hosting?
     
         eg:-
             1. console.log(a); // undefined

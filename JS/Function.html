@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>JavaScript Example with Function...</h2>
+<p id="p1"></p>
+<p id="p2"></p>
+<script> 
+	let FirstName = "xyz";
+	 //let FirstName = document.getElementById("firstname").value;
+	let LastName = "Biswal";
+	const Course = "React"; 
+	let fullresult = FirstName + "/" + LastName + "@" + Course;
+	console.log(fullresult);
+
+	function fullnamedetails()
+	{
+         document.write("My Name is :" + FirstName + LastName + "  " + "And Course is:" + " " + Course);
+	};	
+
+	// function fullnamedetails(firstname,LastName,Course)
+	// {
+ //         document.write("My Name is :" + FirstName + LastName + "  " + "And Course is:" + " " + Course);
+	// };	
+
+	function fullnames()
+	{
+		// Create an Array:
+        const Names = ["Sameer", "jinu", "Biswal","Html"];
+       // Change an element:
+        Names[1] = "Ranjan";
+        Names.push("React");
+        Names.pop("React");
+        console.log(Names);
+      // Add an element:
+        document.write(Names);
+	};
+</script>
+<button onclick="document.getElementById('p1').innerHTML=fullnamedetails()">Name</button>
+<button onclick="document.getElementById('p2').write=fullnames()">Nms</button>
+
+</body>
+</html>
